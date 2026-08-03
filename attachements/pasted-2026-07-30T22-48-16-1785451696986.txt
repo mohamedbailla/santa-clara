@@ -1,0 +1,1120 @@
+BUILD A COMPLETE WEBSITE — SANTA CLARA PLAYA-BAR
+
+Build a complete, premium, modern, responsive website for Santa Clara Playa-bar, a Mediterranean beach bar in Almería, Spain.
+
+The website must feel like a real, polished, professional business website — not a generic AI restaurant template.
+
+Prioritize:
+
+Beautiful visual design
+Mediterranean / beach atmosphere
+Mobile-first UX
+Fast performance
+Easy reservations
+Easy access to the menu
+Strong local identity
+Clear calls to action
+Professional administration system
+1. RESTAURANT INFORMATION
+
+Restaurant name:
+Santa Clara Playa-bar
+
+Business type:
+Beach bar / Spanish Mediterranean restaurant / Bar
+
+Cuisine:
+Spanish / Mediterranean / Beach cuisine
+
+Address:
+P.º Marítimo Carmen de Burgos, 108, 04007 Almería, Spain
+
+Phone:
++34 950 78 16 82
+
+Email:
+[I WILL PROVIDE THIS LATER]
+
+WhatsApp:
+[I WILL PROVIDE THIS LATER]
+
+Instagram:
+https://www.instagram.com/santaclaraplayabar/
+
+Facebook:
+[I WILL PROVIDE THIS LATER]
+
+Website / Online menu:
+https://santaclara.v3coctel.es/
+
+Google Maps:
+[I WILL PROVIDE THIS LATER]
+
+Google Maps Plus Code:
+RHG2+6G Almería
+
+Price range:
+€1–10 per person
+
+Google rating:
+4.0 / 5
+
+Number of reviews:
+Approximately 1,138 reviews
+
+Available services:
+
+Meals / dine-in
+Contactless delivery
+
+Do not invent missing restaurant information.
+
+Any information marked [I WILL PROVIDE THIS LATER] must be stored as an easily editable configuration value.
+
+2. OPENING HOURS
+
+The restaurant is open every day.
+
+Monday:
+09:00–01:00
+
+Tuesday:
+09:00–01:00
+
+Wednesday:
+09:00–01:00
+
+Thursday:
+09:00–01:00
+
+Friday:
+09:00–02:00
+
+Saturday:
+09:00–02:00
+
+Sunday:
+09:00–01:00
+
+There are currently no closed days.
+
+Create a dynamic opening-hours component that:
+
+Automatically detects the current day
+Highlights today's opening hours
+Displays "Open now" when the restaurant is open
+Displays "Closed now" when the restaurant is closed
+Displays the next opening time when closed
+Correctly handles closing times after midnight
+Uses the restaurant's local timezone
+3. BRAND / DESIGN DIRECTION
+
+Create a premium Mediterranean beach-bar visual identity.
+
+Color palette
+
+Use a sophisticated Mediterranean palette based around:
+
+Sandy beige
+Warm off-white
+Sea blue
+Deep navy
+Subtle terracotta
+Natural wood tones
+
+The website should feel warm and sunny.
+
+Avoid making the entire website dark.
+
+Style
+
+Modern coastal / relaxed premium beach bar.
+
+The design should communicate:
+
+Mediterranean lifestyle
+Beach
+Sea
+Summer
+Fresh food
+Cocktails
+Relaxation
+Social atmosphere
+Almería
+Day-to-night experience
+Typography
+
+Use:
+
+Elegant display/serif typography for important headings
+Clean modern sans-serif typography for body text, navigation and UI
+
+Typography must remain highly readable on mobile.
+
+Visual style
+
+Use:
+
+Large cinematic photography
+Mediterranean textures
+Soft shadows
+Elegant spacing
+Rounded cards
+Premium buttons
+Subtle gradients
+Smooth transitions
+Micro-interactions
+Tasteful animations
+
+Do not overuse animations.
+
+The result should feel premium but relaxed.
+
+4. RESPONSIVE DESIGN
+
+The website must be fully responsive.
+
+Optimize specifically for:
+
+Smartphones
+Tablets
+Laptops
+Desktop monitors
+Large screens
+
+Mobile experience is extremely important.
+
+On mobile:
+
+Use large touch targets
+Keep text readable
+Make reservations easy
+Make phone/WhatsApp buttons immediately accessible
+Use a mobile navigation menu
+Make the menu easy to browse
+Make gallery images swipe-friendly
+Keep important CTAs visible
+5. HEADER / NAVIGATION
+
+Create a sticky responsive navigation bar.
+
+Navigation:
+
+Inicio
+Menú
+Galería
+Reservas
+Opiniones
+Ubicación
+Contacto
+
+Header should contain:
+
+Santa Clara Playa-bar branding/logo
+Navigation
+Reservation CTA
+Language switcher
+
+On mobile:
+
+Use a clean hamburger menu
+Keep the reservation CTA easily accessible
+
+When scrolling:
+
+Header should become slightly more compact
+Maintain good readability
+Add a subtle background/shadow
+6. HERO SECTION
+
+Create a visually impressive full-width hero section.
+
+Use a high-quality Mediterranean beach/bar image or video.
+
+The hero should immediately communicate:
+
+Santa Clara Playa-bar
+
+Add headline:
+
+“Sabores mediterráneos frente al mar”
+
+Supporting text:
+
+“Disfruta de buena comida, bebidas y el ambiente mediterráneo de Almería frente al mar.”
+
+Primary CTA:
+
+Reservar mesa
+
+Secondary CTA:
+
+Ver menú
+
+Third CTA:
+
+Cómo llegar
+
+Add a small information area displaying:
+
+📍 Almería
+⭐ 4.0/5
+💶 €1–10 por persona
+🕐 Abierto todos los días
+
+Make the hero visually powerful without becoming cluttered.
+
+7. ABOUT SECTION
+
+Create an "About Santa Clara Playa-bar" section.
+
+Introduce the restaurant as a relaxed Mediterranean beach destination in Almería.
+
+Focus on:
+
+Beach atmosphere
+Mediterranean food
+Drinks
+Relaxed dining
+Sea
+Social atmosphere
+Day-to-night experience
+
+Do not invent historical facts about the restaurant.
+
+Use a split layout:
+
+Left
+
+Large high-quality image.
+
+Right
+Small label
+Heading
+Description
+Opening hours
+CTA
+
+Example heading:
+
+“Un rincón mediterráneo en Almería”
+
+Keep the final copy natural and professional.
+
+8. MENU SECTION
+
+Create a beautiful interactive digital menu.
+
+The menu source is:
+
+https://santaclara.v3coctel.es/
+
+Do not invent real dishes or prices.
+
+If the actual menu can be retrieved from the provided menu source, use the real information.
+
+If it cannot be retrieved, create clearly marked placeholder content and make it easy to replace later.
+
+Categories
+
+Create these categories:
+
+🍳 Desayunos
+🥗 Entrantes y tapas
+🍔 Platos principales
+🐟 Pescados y mariscos
+🍹 Cócteles y bebidas
+🍰 Postres
+
+Each menu item should support:
+
+Dish name
+Description
+Price
+Category
+Image
+Vegetarian indicator
+Vegan indicator
+Allergen information
+
+Add category filtering.
+
+The menu must be easy to browse on mobile.
+
+Use beautiful cards or a premium menu layout.
+
+Add a button:
+
+Ver menú completo
+
+which can link to the restaurant's external menu when appropriate.
+
+9. ONLINE RESERVATION SYSTEM
+
+Create a fully functional reservation system.
+
+Reservation form fields:
+
+First name
+Last name
+Phone
+Email
+Date
+Time
+Number of guests
+Special requests
+
+Optional:
+
+Birthday
+Anniversary
+Other occasion
+Date picker
+Do not allow dates in the past
+Allow future dates
+Clearly indicate selected date
+Respect restaurant opening days/hours
+Time slots
+
+Time slots must respect the restaurant's opening hours.
+
+Opening schedule:
+
+Monday–Thursday:
+09:00–01:00
+
+Friday–Saturday:
+09:00–02:00
+
+Sunday:
+09:00–01:00
+
+Correctly handle times after midnight.
+
+Make reservation slot configuration manageable from the admin panel.
+
+Confirmation
+
+After submission, show a professional confirmation screen.
+
+Example:
+
+“¡Reserva recibida!”
+
+“Tu solicitud de reserva ha sido recibida y será confirmada por nuestro equipo.”
+
+Do not claim a reservation is confirmed until an administrator confirms it.
+
+10. RESERVATION DATA
+
+Each reservation should contain:
+
+Reservation ID
+First name
+Last name
+Phone
+Email
+Date
+Time
+Number of guests
+Special requests
+Occasion
+Status
+Created date/time
+
+Statuses:
+
+Pending
+Confirmed
+Cancelled
+Deleted
+
+Use clear visual status badges.
+
+11. ADMIN PANEL
+
+Create a secure admin dashboard at:
+
+/admin
+
+The admin panel must be password protected.
+
+Admin password
+
+[I WILL PROVIDE THIS LATER]
+
+Do not expose the password in frontend source code.
+
+Use secure authentication and password handling.
+
+Admin dashboard
+
+Display:
+
+Today's reservations
+Upcoming reservations
+Pending reservations
+Confirmed reservations
+Cancelled reservations
+Total guests
+Reservation management
+
+Allow administrators to:
+
+View reservations
+Search reservations
+Filter by date
+Filter by status
+View customer details
+Confirm reservations
+Cancel reservations
+Delete reservations
+Edit reservations
+Add manual reservations
+Reservation details
+
+Show:
+
+Customer name
+Phone
+Email
+Date
+Time
+Party size
+Special requests
+Occasion
+Status
+Creation timestamp
+Admin UX
+
+The dashboard should be:
+
+Clean
+Professional
+Fast
+Mobile-friendly
+Easy for restaurant staff to understand
+
+Add proper loading, empty and error states.
+
+12. ADMIN CONFIGURATION
+
+The admin panel should ideally allow the restaurant owner to manage:
+
+Reservations
+Opening hours
+Reservation time slots
+Maximum reservation capacity
+Menu items
+Menu categories
+Gallery images
+Testimonials
+Restaurant contact information
+
+Do not require code changes for normal restaurant management whenever possible.
+
+13. MULTI-LANGUAGE SYSTEM
+
+Add a floating language switcher at the bottom-left.
+
+Languages:
+
+🇪🇸 Spanish
+🇬🇧 English
+🇫🇷 French
+
+Spanish must be the default language.
+
+Translate all major public-facing content:
+
+Navigation
+Hero
+About
+Menu
+Reservation form
+Opening hours
+Testimonials
+Location
+Contact
+Footer
+Buttons
+Validation messages
+Confirmation messages
+Error messages
+
+The language selection should persist between pages and/or sessions.
+
+14. GALLERY
+
+Create a premium gallery section.
+
+Number of photos:
+
+[I WILL PROVIDE THE NUMBER / PHOTOS LATER]
+
+Suggested photo types:
+
+Beach
+Sea
+Restaurant exterior
+Restaurant interior
+Food
+Tapas
+Cocktails
+Drinks
+Atmosphere
+Customers
+Sunset
+Mediterranean environment
+
+Use a responsive grid/masonry layout.
+
+Clicking an image should open a lightbox.
+
+On mobile:
+
+Support swipe gestures
+Use optimized image sizes
+Keep loading fast
+
+Do not use fake images pretending to be official restaurant photos.
+
+If photos are not provided, use temporary placeholders that are clearly replaceable.
+
+15. TESTIMONIALS / REVIEWS
+
+Create a professional review section.
+
+Display:
+
+4.0 / 5
+
+Based on approximately:
+
+1,138 reviews
+
+Create a visual rating summary.
+
+Do not fabricate customer reviews.
+
+If authentic review content is provided later, display:
+
+Customer name
+Rating
+Review
+Date
+
+If authentic reviews are not available, use placeholders clearly labeled for later replacement.
+
+Add CTA:
+
+“Ver todas las opiniones”
+
+The CTA should eventually link to the restaurant's Google Maps/review page.
+
+Google Maps link:
+
+[I WILL PROVIDE THIS LATER]
+
+16. LOCATION SECTION
+
+Create a dedicated location section.
+
+Display:
+
+Santa Clara Playa-bar
+
+P.º Marítimo Carmen de Burgos, 108
+04007 Almería, Spain
+
+Phone:
+
++34 950 78 16 82
+
+Plus Code:
+
+RHG2+6G Almería
+
+Include:
+
+Embedded Google Maps
+Get Directions button
+Call button
+WhatsApp button
+
+Google Maps URL:
+
+[I WILL PROVIDE THIS LATER]
+
+The map must be responsive.
+
+On mobile, clicking "Cómo llegar" should open the user's preferred map/navigation application where possible.
+
+17. CONTACT SECTION
+
+Create a premium contact section.
+
+Display:
+
+📍 Address
+☎️ Phone
+✉️ Email
+💬 WhatsApp
+📷 Instagram
+📘 Facebook
+
+Known information:
+
+Phone:
++34 950 78 16 82
+
+Instagram:
+https://www.instagram.com/santaclaraplayabar/
+
+Still missing:
+
+Email: [I WILL PROVIDE THIS LATER]
+
+WhatsApp: [I WILL PROVIDE THIS LATER]
+
+Facebook: [I WILL PROVIDE THIS LATER]
+
+Use large CTA buttons:
+
+Llamar
+WhatsApp
+Instagram
+Facebook
+Cómo llegar
+Reservar mesa
+
+Do not display missing information as if it were real.
+
+18. SOCIAL MEDIA
+
+Create social media buttons for:
+
+Instagram
+
+https://www.instagram.com/santaclaraplayabar/
+
+Facebook
+
+[I WILL PROVIDE THIS LATER]
+
+WhatsApp
+
+[I WILL PROVIDE THIS LATER]
+
+Use recognizable icons.
+
+Instagram should link directly to:
+
+https://www.instagram.com/santaclaraplayabar/
+
+Open external social links in a new tab where appropriate.
+
+19. OPENING HOURS COMPONENT
+
+Create a beautiful opening-hours card.
+
+Title:
+
+Horarios
+
+Display:
+
+Monday — 09:00–01:00
+Tuesday — 09:00–01:00
+Wednesday — 09:00–01:00
+Thursday — 09:00–01:00
+Friday — 09:00–02:00
+Saturday — 09:00–02:00
+Sunday — 09:00–01:00
+
+The current day should be visually highlighted.
+
+Show:
+
+🟢 Abierto ahora
+
+or:
+
+🔴 Cerrado ahora
+
+When closed, show the next opening time.
+
+Make sure the logic correctly handles closing times after midnight.
+
+20. FOOTER
+
+Create a premium footer.
+
+Restaurant:
+
+Santa Clara Playa-bar
+
+Description:
+
+“Sabores mediterráneos frente al mar.”
+
+Navigation
+Inicio
+Menú
+Galería
+Reservas
+Opiniones
+Ubicación
+Contacto
+Contact
+P.º Marítimo Carmen de Burgos, 108
+04007 Almería, Spain
++34 950 78 16 82
+Email: [I WILL PROVIDE THIS LATER]
+Opening hours
+
+Monday–Thursday: 09:00–01:00
+Friday–Saturday: 09:00–02:00
+Sunday: 09:00–01:00
+
+Social
+Instagram
+Facebook
+WhatsApp
+
+Also include:
+
+Language selector
+Reservation CTA
+Privacy Policy
+Cookie Policy
+Copyright
+21. FLOATING ACTION BUTTONS
+
+Consider adding a mobile-friendly floating action area.
+
+Possible buttons:
+
+📞 Call
+💬 WhatsApp
+📅 Reserve
+
+Only display WhatsApp if the WhatsApp number is provided.
+
+The buttons must not obstruct important content.
+
+22. SEO
+
+Optimize the website for local SEO.
+
+Suggested title:
+
+Santa Clara Playa-bar | Bar y restaurante frente al mar en Almería
+
+Suggested meta description:
+
+Santa Clara Playa-bar en Almería. Disfruta de gastronomía mediterránea, bebidas y ambiente frente al mar. Consulta el menú, horarios y reserva tu mesa.
+
+Use structured data/schema where appropriate:
+
+Restaurant
+LocalBusiness
+OpeningHours
+Address
+Phone
+Menu
+Reviews when valid
+
+Suggested local keywords:
+
+Santa Clara Playa-bar
+restaurante Almería
+beach bar Almería
+chiringuito Almería
+restaurante frente al mar Almería
+tapas Almería
+bar playa Almería
+
+Do not use keyword stuffing.
+
+23. ACCESSIBILITY
+
+Follow modern accessibility practices.
+
+Include:
+
+Semantic HTML
+Correct heading hierarchy
+Alt text
+Keyboard navigation
+Accessible forms
+Visible focus states
+Good color contrast
+ARIA labels where necessary
+Large touch targets
+Accessible error messages
+24. PERFORMANCE
+
+Optimize for speed.
+
+Implement:
+
+Lazy loading images
+Responsive images
+Modern image formats
+Efficient components
+Minimal unnecessary JavaScript
+Optimized fonts
+Good Core Web Vitals
+Semantic HTML
+Fast initial page load
+
+Avoid unnecessary heavy animations and libraries.
+
+25. ERROR / EMPTY STATES
+
+Create polished states for:
+
+Reservation failed
+Reservation pending
+No available time slots
+No reservations
+Invalid admin password
+Network error
+Menu unavailable
+Gallery unavailable
+Missing content
+
+Never leave a blank or broken UI.
+
+26. SECURITY
+
+The admin panel must be genuinely protected.
+
+Do not simply hide /admin.
+
+Implement proper authentication.
+
+Do not expose:
+
+Admin password
+Reservation data
+Customer information
+Private configuration
+
+in public frontend code.
+
+Customer reservation information must only be accessible to authorized administrators.
+
+27. DATA CONFIGURATION
+
+Create a centralized configuration/data structure so the following can be updated easily later:
+
+Restaurant name
+Address
+Phone
+Email
+WhatsApp
+Instagram
+Facebook
+Google Maps
+Opening hours
+Menu categories
+Menu items
+Prices
+Gallery images
+Testimonials
+Admin settings
+
+Current known data:
+
+Restaurant:
+Santa Clara Playa-bar
+
+Address:
+P.º Marítimo Carmen de Burgos, 108,
+04007 Almería, Spain
+
+Phone:
++34 950 78 16 82
+
+Instagram:
+https://www.instagram.com/santaclaraplayabar/
+
+Website/Menu:
+https://santaclara.v3coctel.es/
+
+Plus Code:
+RHG2+6G Almería
+
+Price:
+€1–10 per person
+
+Rating:
+4.0/5
+
+Reviews:
+Approximately 1,138
+
+Monday:
+09:00–01:00
+
+Tuesday:
+09:00–01:00
+
+Wednesday:
+09:00–01:00
+
+Thursday:
+09:00–01:00
+
+Friday:
+09:00–02:00
+
+Saturday:
+09:00–02:00
+
+Sunday:
+09:00–01:00
+
+Unknown data:
+
+Email:
+[I WILL PROVIDE THIS LATER]
+
+WhatsApp:
+[I WILL PROVIDE THIS LATER]
+
+Facebook:
+[I WILL PROVIDE THIS LATER]
+
+Google Maps URL:
+[I WILL PROVIDE THIS LATER]
+
+Admin password:
+[I WILL PROVIDE THIS LATER]
+
+Gallery photos:
+[I WILL PROVIDE THIS LATER]
+
+Number of gallery photos:
+[I WILL PROVIDE THIS LATER]
+
+Real menu:
+[USE https://santaclara.v3coctel.es/ WHEN AVAILABLE]
+
+Authentic testimonials:
+[I WILL PROVIDE THIS LATER IF NEEDED]
+28. IMPORTANT — DO NOT INVENT INFORMATION
+
+This is extremely important.
+
+Do NOT invent:
+
+Phone numbers
+Email addresses
+WhatsApp numbers
+Facebook URLs
+Google Maps URLs
+Menu dishes
+Menu prices
+Restaurant history
+Customer reviews
+Staff names
+Awards
+Opening rules
+Restaurant claims
+
+When information is missing, use:
+
+[I WILL PROVIDE THIS LATER]
+
+Make the missing information easy to replace through configuration or the admin panel.
+
+29. FINAL USER EXPERIENCE
+
+The website should guide visitors naturally through this journey:
+
+Step 1
+
+Discover Santa Clara Playa-bar through the hero.
+
+Step 2
+
+Learn about the restaurant and Mediterranean atmosphere.
+
+Step 3
+
+Browse the menu.
+
+Step 4
+
+See real restaurant/gallery photos.
+
+Step 5
+
+Read reviews.
+
+Step 6
+
+Check opening hours.
+
+Step 7
+
+Find the location.
+
+Step 8
+
+Contact the restaurant.
+
+Step 9
+
+Make a reservation.
+
+The main CTA throughout the website should be:
+
+Reservar mesa
+
+Secondary CTAs:
+
+Ver menú
+
+Cómo llegar
+
+Contactar
+
+30. FINAL DESIGN REQUIREMENT
+
+The final website should feel like a premium Mediterranean beach destination in Almería.
+
+It should be:
+
+Modern
+Elegant
+Warm
+Mediterranean
+Relaxed
+Premium
+Social
+Visually rich
+Fast
+Mobile-first
+Easy to navigate
+
+Avoid:
+
+Generic restaurant templates
+Excessive gradients
+Excessive animations
+Overly dark designs
+Cheap-looking UI
+Fake reviews
+Fake menu information
+Fake restaurant history
+Placeholder text visible in the final public website
+
+The website should look ready for a real restaurant to use professionally.
+
+Build the complete frontend, reservation functionality, multilingual experience, gallery, menu, location, contact system and secure /admin reservation management.
+
+Any missing information marked [I WILL PROVIDE THIS LATER] must remain configurable and must not be fabricated.

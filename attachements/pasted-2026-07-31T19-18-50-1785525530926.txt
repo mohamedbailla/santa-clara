@@ -1,0 +1,19 @@
+Use a natural color palette: forest green, moss green, olive, earthy brown, beige, and soft cream.
+Add subtle leaves, branches, vines, flowers, and natural textures throughout the UI.
+Make the UI elements feel organic instead of overly geometric.
+Buttons should look inspired by leaves, tree bark, wooden signs, or forest elements. For example, some buttons can have a leaf-shaped or slightly irregular organic shape.
+Use leaf-inspired icons instead of generic icons where appropriate.
+Cards and containers can have subtle organic/rounded shapes, like natural stones, leaves, or wooden panels.
+Add subtle forest details in the background, such as faint leaves, small plants, branches, or soft sunlight effects, without making the interface cluttered.
+Use soft shadows and natural textures to create depth.
+Add subtle animations such as leaves gently moving, floating particles, or a slight wind effect when appropriate.
+Hover effects should feel natural, for example a leaf slightly moving, growing, or changing color.
+Keep the website modern, clean, readable, and professional. Do not make it look like a childish cartoon.
+Make sure the text remains highly readable and the UI remains easy to navigate.
+Keep good spacing, responsive design, accessibility, and usability.
+Apply the forest/nature aesthetic consistently to buttons, navbar, cards, forms, inputs, backgrounds, icons, alerts, and other UI components.
+Important:
+
+Do not completely change the website's functionality or information architecture. Focus primarily on visual redesign and theming.
+
+The final result should feel like a modern website hidden inside a beautiful enchanted forest, combining a professional UI with organic natural elements.
