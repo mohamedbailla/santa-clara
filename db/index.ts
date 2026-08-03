@@ -2,20 +2,9 @@ import 'server-only'
 import { cache } from 'react'
 import { drizzle } from 'drizzle-orm/postgres-js'
 import postgres from 'postgres'
+import { readFileSync } from 'fs'
+import { join } from 'path'
 
-// Create one postgres client PER REQUEST, scoped via React's `cache()`.
-//
-// Do NOT cache the client on `globalThis`: Cloudflare Workers (workerd) forbids
-// reusing an I/O object (the DB socket) created in one request from another
-// request. A cross-request cached client makes concurrent requests on a freshly
-// spun-up isolate await a connection promise that belongs to a different
-// request's context, which the runtime flags as "hung" and returns as
-// Error 1101 (it self-heals once the connection is established, hence the
-// intermittent failures right after a deploy or on isolate cold-start).
-//
-// `cache()` scopes the client to a single request: reused within the request
-// (so the lazy proxy below does not open a new connection on every property
-// access), and discarded between requests (no illegal cross-request reuse).
 const getClient = cache(() => {
   if (!process.env.DATABASE_URL) {
     throw new Error('DATABASE_URL is not set')
@@ -31,10 +20,29 @@ function getDb() {
   return drizzle(getClient())
 }
 
-// Lazy proxy: the DB connection is only established at runtime (not at build /
-// module-eval time) and is resolved per request through `getClient()`.
+// Run the initial migration once per process startup
+let migrated = false
+async function ensureMigrated() {
+  if (migrated) return
+  migrated = true
+  try {
+    const sql = readFileSync(
+      join(process.cwd(), 'db/migrations/0000_initial.sql'),
+      'utf8'
+    )
+    const client = getClient()
+    await client.unsafe(sql)
+  } catch (e) {
+    // Non-fatal: table may already exist
+    console.warn('Migration note:', (e as Error).message)
+  }
+}
+
+// Lazy proxy: establishes DB connection at runtime, not at build time
 export const db = new Proxy({} as ReturnType<typeof getDb>, {
   get(_target, prop: string | symbol) {
+    // Fire-and-forget migration on first access
+    ensureMigrated().catch(console.error)
     return (getDb() as unknown as Record<string | symbol, unknown>)[prop]
   },
 })

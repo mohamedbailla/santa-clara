@@ -22,7 +22,7 @@ export const reservations = pgTable("reservations", {
   firstName: text("first_name").notNull(),
   lastName: text("last_name").notNull(),
   phone: text("phone").notNull(),
-  email: text("email").notNull(),
+  email: text("email"),
   // Booking
   date: text("date").notNull(), // "YYYY-MM-DD"
   time: text("time").notNull(), // "HH:MM"
