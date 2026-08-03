@@ -193,7 +193,7 @@ function EditModal({ reservation, onClose, onSaved }: { reservation: Reservation
           </div>
           <div className="grid grid-cols-2 gap-3">
             <div><label className="block text-xs font-semibold text-[#7A9E50] uppercase tracking-wider mb-1.5">Teléfono</label><input value={form.phone} onChange={e => setForm(f => ({ ...f, phone: e.target.value }))} className={inp} /></div>
-            <div><label className="block text-xs font-semibold text-[#7A9E50] uppercase tracking-wider mb-1.5">Email</label><input value={form.email} onChange={e => setForm(f => ({ ...f, email: e.target.value }))} className={inp} /></div>
+            <div><label className="block text-xs font-semibold text-[#7A9E50] uppercase tracking-wider mb-1.5">Email <span className="text-[#7A9E50]/50 normal-case font-normal">(opcional)</span></label><input value={form.email} onChange={e => setForm(f => ({ ...f, email: e.target.value }))} className={inp} /></div>
           </div>
           <div className="grid grid-cols-3 gap-3">
             <div><label className="block text-xs font-semibold text-[#7A9E50] uppercase tracking-wider mb-1.5">Fecha</label><input type="date" value={form.date} onChange={e => setForm(f => ({ ...f, date: e.target.value }))} className={inp} /></div>
@@ -269,7 +269,7 @@ function AddModal({ onClose, onSaved }: { onClose: () => void; onSaved: () => vo
           </div>
           <div className="grid grid-cols-2 gap-3">
             <div><label className="block text-xs font-semibold text-[#7A9E50] uppercase tracking-wider mb-1.5">Teléfono *</label><input value={form.phone} onChange={e => setForm(f => ({ ...f, phone: e.target.value }))} className={inp} /></div>
-            <div><label className="block text-xs font-semibold text-[#7A9E50] uppercase tracking-wider mb-1.5">Email *</label><input value={form.email} onChange={e => setForm(f => ({ ...f, email: e.target.value }))} className={inp} /></div>
+            <div><label className="block text-xs font-semibold text-[#7A9E50] uppercase tracking-wider mb-1.5">Email <span className="text-[#7A9E50]/50 normal-case font-normal">(opcional)</span></label><input value={form.email} onChange={e => setForm(f => ({ ...f, email: e.target.value }))} className={inp} /></div>
           </div>
           <div className="grid grid-cols-3 gap-3">
             <div><label className="block text-xs font-semibold text-[#7A9E50] uppercase tracking-wider mb-1.5">Fecha</label><input type="date" value={form.date} onChange={e => setForm(f => ({ ...f, date: e.target.value }))} className={inp} /></div>

@@ -91,7 +91,7 @@ const manualSchema = z.object({
   firstName: z.string().min(1).max(100),
   lastName: z.string().min(1).max(100),
   phone: z.string().min(6).max(30),
-  email: z.string().email(),
+  email: z.string().email().optional().or(z.literal("")),
   date: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
   time: z.string().regex(/^\d{2}:\d{2}$/),
   guests: z.number().int().min(1).max(50),
