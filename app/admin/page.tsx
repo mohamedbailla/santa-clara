@@ -119,6 +119,19 @@ function LoginScreen({ onLogin }: { onLogin: () => void }) {
           <p className="text-center text-[#7A9E50]/40 text-xs mt-6">
             Acceso exclusivo para personal autorizado
           </p>
+
+          <div className="mt-5 flex justify-center">
+            <a
+              href="/"
+              className="inline-flex items-center gap-1.5 text-xs text-[#7A9E50]/50 hover:text-[#7A9E50] transition-colors group"
+            >
+              <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"
+                className="w-3.5 h-3.5 transition-transform group-hover:-translate-x-0.5">
+                <path d="M10 4L6 8l4 4" />
+              </svg>
+              Volver al sitio
+            </a>
+          </div>
         </div>
       </div>
     </div>
